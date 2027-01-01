@@ -4,7 +4,7 @@ RUN git clone -b master https://github.com/vulcand/vulcand.git /srv/app/src && \
   cd /srv/app/src && \
   GO111MODULE=on go install ./...
 
-FROM ghcr.io/dockhippie/alpine:latest-arm@sha256:bbc0e50757474793e4dbd85055e457b1a7d0cc7bdbdb3e739c61b21f147eb20b
+FROM ghcr.io/dockhippie/alpine:latest-arm@sha256:919eff0f00e118d28b438c001ef22925beb3f95990eb978547503561781a11c8
 
 EXPOSE 8181 8182
 
